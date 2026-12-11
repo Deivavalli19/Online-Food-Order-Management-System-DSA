@@ -1,0 +1,834 @@
+[
+  {
+    "rest": "Spice Garden",
+    "area": "Anna Nagar",
+    "cat": "Veg",
+    "name": "Paneer Butter Masala",
+    "price": 220,
+    "rating": 4.5
+  },
+  {
+    "rest": "Spice Garden",
+    "area": "Anna Nagar",
+    "cat": "Veg",
+    "name": "Veg Biryani",
+    "price": 180,
+    "rating": 4.3
+  },
+  {
+    "rest": "Spice Garden",
+    "area": "Anna Nagar",
+    "cat": "Veg",
+    "name": "Dal Tadka",
+    "price": 140,
+    "rating": 4.2
+  },
+  {
+    "rest": "Spice Garden",
+    "area": "Anna Nagar",
+    "cat": "Veg",
+    "name": "Mushroom Masala",
+    "price": 200,
+    "rating": 4.1
+  },
+  {
+    "rest": "Spice Garden",
+    "area": "Anna Nagar",
+    "cat": "Dessert",
+    "name": "Gulab Jamun",
+    "price": 80,
+    "rating": 4.5
+  },
+  {
+    "rest": "Spice Garden",
+    "area": "Anna Nagar",
+    "cat": "Dessert",
+    "name": "Chocolate Brownie",
+    "price": 120,
+    "rating": 4.6
+  },
+  {
+    "rest": "Spice Garden",
+    "area": "Anna Nagar",
+    "cat": "Dessert",
+    "name": "Ice Cream Sundae",
+    "price": 110,
+    "rating": 4.4
+  },
+  {
+    "rest": "Spice Garden",
+    "area": "Anna Nagar",
+    "cat": "Dessert",
+    "name": "Rasmalai",
+    "price": 100,
+    "rating": 4.5
+  },
+  {
+    "rest": "Biryani Bhavan",
+    "area": "T Nagar",
+    "cat": "Non-Veg",
+    "name": "Butter Chicken",
+    "price": 285,
+    "rating": 4.6
+  },
+  {
+    "rest": "Biryani Bhavan",
+    "area": "T Nagar",
+    "cat": "Non-Veg",
+    "name": "Mutton Curry",
+    "price": 345,
+    "rating": 4.5
+  },
+  {
+    "rest": "Biryani Bhavan",
+    "area": "T Nagar",
+    "cat": "Non-Veg",
+    "name": "Fish Fry",
+    "price": 265,
+    "rating": 4.3
+  },
+  {
+    "rest": "Biryani Bhavan",
+    "area": "T Nagar",
+    "cat": "Non-Veg",
+    "name": "Chicken 65",
+    "price": 225,
+    "rating": 4.4
+  },
+  {
+    "rest": "Biryani Bhavan",
+    "area": "T Nagar",
+    "cat": "Fast Food",
+    "name": "Cheese Pizza",
+    "price": 204,
+    "rating": 4.4
+  },
+  {
+    "rest": "Biryani Bhavan",
+    "area": "T Nagar",
+    "cat": "Fast Food",
+    "name": "French Fries",
+    "price": 94,
+    "rating": 4.2
+  },
+  {
+    "rest": "Biryani Bhavan",
+    "area": "T Nagar",
+    "cat": "Fast Food",
+    "name": "Chicken Wrap",
+    "price": 154,
+    "rating": 4.3
+  },
+  {
+    "rest": "Biryani Bhavan",
+    "area": "T Nagar",
+    "cat": "Fast Food",
+    "name": "Veg Sandwich",
+    "price": 84,
+    "rating": 4.0
+  },
+  {
+    "rest": "Green Leaf",
+    "area": "Adyar",
+    "cat": "Veg",
+    "name": "Dal Tadka",
+    "price": 150,
+    "rating": 4.2
+  },
+  {
+    "rest": "Green Leaf",
+    "area": "Adyar",
+    "cat": "Veg",
+    "name": "Mushroom Masala",
+    "price": 210,
+    "rating": 4.1
+  },
+  {
+    "rest": "Green Leaf",
+    "area": "Adyar",
+    "cat": "Veg",
+    "name": "Veg Pulao",
+    "price": 160,
+    "rating": 4.0
+  },
+  {
+    "rest": "Green Leaf",
+    "area": "Adyar",
+    "cat": "Veg",
+    "name": "Palak Paneer",
+    "price": 220,
+    "rating": 4.4
+  },
+  {
+    "rest": "Green Leaf",
+    "area": "Adyar",
+    "cat": "Fresh Juice",
+    "name": "Mango Juice",
+    "price": 90,
+    "rating": 4.5
+  },
+  {
+    "rest": "Green Leaf",
+    "area": "Adyar",
+    "cat": "Fresh Juice",
+    "name": "Pineapple Juice",
+    "price": 85,
+    "rating": 4.1
+  },
+  {
+    "rest": "Green Leaf",
+    "area": "Adyar",
+    "cat": "Fresh Juice",
+    "name": "Pomegranate Juice",
+    "price": 105,
+    "rating": 4.4
+  },
+  {
+    "rest": "Green Leaf",
+    "area": "Adyar",
+    "cat": "Fresh Juice",
+    "name": "Sweet Lime Juice",
+    "price": 70,
+    "rating": 4.0
+  },
+  {
+    "rest": "Sweet Tooth",
+    "area": "Velachery",
+    "cat": "Dessert",
+    "name": "Rasmalai",
+    "price": 100,
+    "rating": 4.5
+  },
+  {
+    "rest": "Sweet Tooth",
+    "area": "Velachery",
+    "cat": "Dessert",
+    "name": "Cheesecake",
+    "price": 160,
+    "rating": 4.7
+  },
+  {
+    "rest": "Sweet Tooth",
+    "area": "Velachery",
+    "cat": "Dessert",
+    "name": "Kulfi",
+    "price": 70,
+    "rating": 4.2
+  },
+  {
+    "rest": "Sweet Tooth",
+    "area": "Velachery",
+    "cat": "Dessert",
+    "name": "Gulab Jamun",
+    "price": 80,
+    "rating": 4.5
+  },
+  {
+    "rest": "Sweet Tooth",
+    "area": "Velachery",
+    "cat": "Fresh Juice",
+    "name": "Pineapple Juice",
+    "price": 75,
+    "rating": 4.1
+  },
+  {
+    "rest": "Sweet Tooth",
+    "area": "Velachery",
+    "cat": "Fresh Juice",
+    "name": "Pomegranate Juice",
+    "price": 95,
+    "rating": 4.4
+  },
+  {
+    "rest": "Sweet Tooth",
+    "area": "Velachery",
+    "cat": "Fresh Juice",
+    "name": "Sweet Lime Juice",
+    "price": 60,
+    "rating": 4.0
+  },
+  {
+    "rest": "Sweet Tooth",
+    "area": "Velachery",
+    "cat": "Fresh Juice",
+    "name": "Orange Juice",
+    "price": 70,
+    "rating": 4.2
+  },
+  {
+    "rest": "Burger Barn",
+    "area": "Guindy",
+    "cat": "Fast Food",
+    "name": "Veg Sandwich",
+    "price": 84,
+    "rating": 4.0
+  },
+  {
+    "rest": "Burger Barn",
+    "area": "Guindy",
+    "cat": "Fast Food",
+    "name": "Chicken Nuggets",
+    "price": 134,
+    "rating": 4.2
+  },
+  {
+    "rest": "Burger Barn",
+    "area": "Guindy",
+    "cat": "Fast Food",
+    "name": "Veg Burger",
+    "price": 104,
+    "rating": 4.1
+  },
+  {
+    "rest": "Burger Barn",
+    "area": "Guindy",
+    "cat": "Fast Food",
+    "name": "Cheese Pizza",
+    "price": 204,
+    "rating": 4.4
+  },
+  {
+    "rest": "Burger Barn",
+    "area": "Guindy",
+    "cat": "Dessert",
+    "name": "Cheesecake",
+    "price": 165,
+    "rating": 4.7
+  },
+  {
+    "rest": "Burger Barn",
+    "area": "Guindy",
+    "cat": "Dessert",
+    "name": "Kulfi",
+    "price": 75,
+    "rating": 4.2
+  },
+  {
+    "rest": "Burger Barn",
+    "area": "Guindy",
+    "cat": "Dessert",
+    "name": "Gulab Jamun",
+    "price": 85,
+    "rating": 4.5
+  },
+  {
+    "rest": "Burger Barn",
+    "area": "Guindy",
+    "cat": "Dessert",
+    "name": "Chocolate Brownie",
+    "price": 125,
+    "rating": 4.6
+  },
+  {
+    "rest": "Royal Tandoor",
+    "area": "Anna Nagar",
+    "cat": "Non-Veg",
+    "name": "Egg Curry",
+    "price": 170,
+    "rating": 4.0
+  },
+  {
+    "rest": "Royal Tandoor",
+    "area": "Anna Nagar",
+    "cat": "Non-Veg",
+    "name": "Chicken Biryani",
+    "price": 260,
+    "rating": 4.7
+  },
+  {
+    "rest": "Royal Tandoor",
+    "area": "Anna Nagar",
+    "cat": "Non-Veg",
+    "name": "Butter Chicken",
+    "price": 290,
+    "rating": 4.6
+  },
+  {
+    "rest": "Royal Tandoor",
+    "area": "Anna Nagar",
+    "cat": "Non-Veg",
+    "name": "Mutton Curry",
+    "price": 350,
+    "rating": 4.5
+  },
+  {
+    "rest": "Royal Tandoor",
+    "area": "Anna Nagar",
+    "cat": "Veg",
+    "name": "Palak Paneer",
+    "price": 220,
+    "rating": 4.4
+  },
+  {
+    "rest": "Royal Tandoor",
+    "area": "Anna Nagar",
+    "cat": "Veg",
+    "name": "Paneer Butter Masala",
+    "price": 230,
+    "rating": 4.5
+  },
+  {
+    "rest": "Royal Tandoor",
+    "area": "Anna Nagar",
+    "cat": "Veg",
+    "name": "Veg Biryani",
+    "price": 190,
+    "rating": 4.3
+  },
+  {
+    "rest": "Royal Tandoor",
+    "area": "Anna Nagar",
+    "cat": "Veg",
+    "name": "Dal Tadka",
+    "price": 150,
+    "rating": 4.2
+  },
+  {
+    "rest": "Juice Junction",
+    "area": "Tambaram",
+    "cat": "Fresh Juice",
+    "name": "Orange Juice",
+    "price": 70,
+    "rating": 4.2
+  },
+  {
+    "rest": "Juice Junction",
+    "area": "Tambaram",
+    "cat": "Fresh Juice",
+    "name": "Watermelon Juice",
+    "price": 60,
+    "rating": 4.3
+  },
+  {
+    "rest": "Juice Junction",
+    "area": "Tambaram",
+    "cat": "Fresh Juice",
+    "name": "Mango Juice",
+    "price": 80,
+    "rating": 4.5
+  },
+  {
+    "rest": "Juice Junction",
+    "area": "Tambaram",
+    "cat": "Fresh Juice",
+    "name": "Pineapple Juice",
+    "price": 75,
+    "rating": 4.1
+  },
+  {
+    "rest": "Juice Junction",
+    "area": "Tambaram",
+    "cat": "Fast Food",
+    "name": "Veg Burger",
+    "price": 99,
+    "rating": 4.1
+  },
+  {
+    "rest": "Juice Junction",
+    "area": "Tambaram",
+    "cat": "Fast Food",
+    "name": "Cheese Pizza",
+    "price": 199,
+    "rating": 4.4
+  },
+  {
+    "rest": "Juice Junction",
+    "area": "Tambaram",
+    "cat": "Fast Food",
+    "name": "French Fries",
+    "price": 89,
+    "rating": 4.2
+  },
+  {
+    "rest": "Juice Junction",
+    "area": "Tambaram",
+    "cat": "Fast Food",
+    "name": "Chicken Wrap",
+    "price": 149,
+    "rating": 4.3
+  },
+  {
+    "rest": "Pizza Planet",
+    "area": "T Nagar",
+    "cat": "Fast Food",
+    "name": "Cheese Pizza",
+    "price": 204,
+    "rating": 4.4
+  },
+  {
+    "rest": "Pizza Planet",
+    "area": "T Nagar",
+    "cat": "Fast Food",
+    "name": "French Fries",
+    "price": 94,
+    "rating": 4.2
+  },
+  {
+    "rest": "Pizza Planet",
+    "area": "T Nagar",
+    "cat": "Fast Food",
+    "name": "Chicken Wrap",
+    "price": 154,
+    "rating": 4.3
+  },
+  {
+    "rest": "Pizza Planet",
+    "area": "T Nagar",
+    "cat": "Fast Food",
+    "name": "Veg Sandwich",
+    "price": 84,
+    "rating": 4.0
+  },
+  {
+    "rest": "Pizza Planet",
+    "area": "T Nagar",
+    "cat": "Veg",
+    "name": "Veg Biryani",
+    "price": 185,
+    "rating": 4.3
+  },
+  {
+    "rest": "Pizza Planet",
+    "area": "T Nagar",
+    "cat": "Veg",
+    "name": "Dal Tadka",
+    "price": 145,
+    "rating": 4.2
+  },
+  {
+    "rest": "Pizza Planet",
+    "area": "T Nagar",
+    "cat": "Veg",
+    "name": "Mushroom Masala",
+    "price": 205,
+    "rating": 4.1
+  },
+  {
+    "rest": "Pizza Planet",
+    "area": "T Nagar",
+    "cat": "Veg",
+    "name": "Veg Pulao",
+    "price": 155,
+    "rating": 4.0
+  },
+  {
+    "rest": "Sea Breeze Grill",
+    "area": "Adyar",
+    "cat": "Non-Veg",
+    "name": "Mutton Curry",
+    "price": 350,
+    "rating": 4.5
+  },
+  {
+    "rest": "Sea Breeze Grill",
+    "area": "Adyar",
+    "cat": "Non-Veg",
+    "name": "Fish Fry",
+    "price": 270,
+    "rating": 4.3
+  },
+  {
+    "rest": "Sea Breeze Grill",
+    "area": "Adyar",
+    "cat": "Non-Veg",
+    "name": "Chicken 65",
+    "price": 230,
+    "rating": 4.4
+  },
+  {
+    "rest": "Sea Breeze Grill",
+    "area": "Adyar",
+    "cat": "Non-Veg",
+    "name": "Egg Curry",
+    "price": 170,
+    "rating": 4.0
+  },
+  {
+    "rest": "Sea Breeze Grill",
+    "area": "Adyar",
+    "cat": "Fresh Juice",
+    "name": "Mango Juice",
+    "price": 90,
+    "rating": 4.5
+  },
+  {
+    "rest": "Sea Breeze Grill",
+    "area": "Adyar",
+    "cat": "Fresh Juice",
+    "name": "Pineapple Juice",
+    "price": 85,
+    "rating": 4.1
+  },
+  {
+    "rest": "Sea Breeze Grill",
+    "area": "Adyar",
+    "cat": "Fresh Juice",
+    "name": "Pomegranate Juice",
+    "price": 105,
+    "rating": 4.4
+  },
+  {
+    "rest": "Sea Breeze Grill",
+    "area": "Adyar",
+    "cat": "Fresh Juice",
+    "name": "Sweet Lime Juice",
+    "price": 70,
+    "rating": 4.0
+  },
+  {
+    "rest": "Dessert Dreams",
+    "area": "Guindy",
+    "cat": "Dessert",
+    "name": "Rasmalai",
+    "price": 100,
+    "rating": 4.5
+  },
+  {
+    "rest": "Dessert Dreams",
+    "area": "Guindy",
+    "cat": "Dessert",
+    "name": "Cheesecake",
+    "price": 160,
+    "rating": 4.7
+  },
+  {
+    "rest": "Dessert Dreams",
+    "area": "Guindy",
+    "cat": "Dessert",
+    "name": "Kulfi",
+    "price": 70,
+    "rating": 4.2
+  },
+  {
+    "rest": "Dessert Dreams",
+    "area": "Guindy",
+    "cat": "Dessert",
+    "name": "Gulab Jamun",
+    "price": 80,
+    "rating": 4.5
+  },
+  {
+    "rest": "Dessert Dreams",
+    "area": "Guindy",
+    "cat": "Veg",
+    "name": "Mushroom Masala",
+    "price": 200,
+    "rating": 4.1
+  },
+  {
+    "rest": "Dessert Dreams",
+    "area": "Guindy",
+    "cat": "Veg",
+    "name": "Veg Pulao",
+    "price": 150,
+    "rating": 4.0
+  },
+  {
+    "rest": "Dessert Dreams",
+    "area": "Guindy",
+    "cat": "Veg",
+    "name": "Palak Paneer",
+    "price": 210,
+    "rating": 4.4
+  },
+  {
+    "rest": "Dessert Dreams",
+    "area": "Guindy",
+    "cat": "Veg",
+    "name": "Paneer Butter Masala",
+    "price": 220,
+    "rating": 4.5
+  },
+  {
+    "rest": "Curry Leaf",
+    "area": "Velachery",
+    "cat": "Veg",
+    "name": "Veg Pulao",
+    "price": 155,
+    "rating": 4.0
+  },
+  {
+    "rest": "Curry Leaf",
+    "area": "Velachery",
+    "cat": "Veg",
+    "name": "Palak Paneer",
+    "price": 215,
+    "rating": 4.4
+  },
+  {
+    "rest": "Curry Leaf",
+    "area": "Velachery",
+    "cat": "Veg",
+    "name": "Paneer Butter Masala",
+    "price": 225,
+    "rating": 4.5
+  },
+  {
+    "rest": "Curry Leaf",
+    "area": "Velachery",
+    "cat": "Veg",
+    "name": "Veg Biryani",
+    "price": 185,
+    "rating": 4.3
+  },
+  {
+    "rest": "Curry Leaf",
+    "area": "Velachery",
+    "cat": "Non-Veg",
+    "name": "Chicken 65",
+    "price": 225,
+    "rating": 4.4
+  },
+  {
+    "rest": "Curry Leaf",
+    "area": "Velachery",
+    "cat": "Non-Veg",
+    "name": "Egg Curry",
+    "price": 165,
+    "rating": 4.0
+  },
+  {
+    "rest": "Curry Leaf",
+    "area": "Velachery",
+    "cat": "Non-Veg",
+    "name": "Chicken Biryani",
+    "price": 255,
+    "rating": 4.7
+  },
+  {
+    "rest": "Curry Leaf",
+    "area": "Velachery",
+    "cat": "Non-Veg",
+    "name": "Butter Chicken",
+    "price": 285,
+    "rating": 4.6
+  },
+  {
+    "rest": "Curry Leaf",
+    "area": "Velachery",
+    "cat": "Dessert",
+    "name": "Cheesecake",
+    "price": 165,
+    "rating": 4.7
+  },
+  {
+    "rest": "Curry Leaf",
+    "area": "Velachery",
+    "cat": "Dessert",
+    "name": "Kulfi",
+    "price": 75,
+    "rating": 4.2
+  },
+  {
+    "rest": "Curry Leaf",
+    "area": "Velachery",
+    "cat": "Dessert",
+    "name": "Gulab Jamun",
+    "price": 85,
+    "rating": 4.5
+  },
+  {
+    "rest": "Curry Leaf",
+    "area": "Velachery",
+    "cat": "Dessert",
+    "name": "Chocolate Brownie",
+    "price": 125,
+    "rating": 4.6
+  },
+  {
+    "rest": "Snack Shack",
+    "area": "Tambaram",
+    "cat": "Fast Food",
+    "name": "Chicken Nuggets",
+    "price": 139,
+    "rating": 4.2
+  },
+  {
+    "rest": "Snack Shack",
+    "area": "Tambaram",
+    "cat": "Fast Food",
+    "name": "Veg Burger",
+    "price": 109,
+    "rating": 4.1
+  },
+  {
+    "rest": "Snack Shack",
+    "area": "Tambaram",
+    "cat": "Fast Food",
+    "name": "Cheese Pizza",
+    "price": 209,
+    "rating": 4.4
+  },
+  {
+    "rest": "Snack Shack",
+    "area": "Tambaram",
+    "cat": "Fast Food",
+    "name": "French Fries",
+    "price": 99,
+    "rating": 4.2
+  },
+  {
+    "rest": "Snack Shack",
+    "area": "Tambaram",
+    "cat": "Fresh Juice",
+    "name": "Sweet Lime Juice",
+    "price": 70,
+    "rating": 4.0
+  },
+  {
+    "rest": "Snack Shack",
+    "area": "Tambaram",
+    "cat": "Fresh Juice",
+    "name": "Orange Juice",
+    "price": 80,
+    "rating": 4.2
+  },
+  {
+    "rest": "Snack Shack",
+    "area": "Tambaram",
+    "cat": "Fresh Juice",
+    "name": "Watermelon Juice",
+    "price": 70,
+    "rating": 4.3
+  },
+  {
+    "rest": "Snack Shack",
+    "area": "Tambaram",
+    "cat": "Fresh Juice",
+    "name": "Mango Juice",
+    "price": 90,
+    "rating": 4.5
+  },
+  {
+    "rest": "Snack Shack",
+    "area": "Tambaram",
+    "cat": "Non-Veg",
+    "name": "Egg Curry",
+    "price": 170,
+    "rating": 4.0
+  },
+  {
+    "rest": "Snack Shack",
+    "area": "Tambaram",
+    "cat": "Non-Veg",
+    "name": "Chicken Biryani",
+    "price": 260,
+    "rating": 4.7
+  },
+  {
+    "rest": "Snack Shack",
+    "area": "Tambaram",
+    "cat": "Non-Veg",
+    "name": "Butter Chicken",
+    "price": 290,
+    "rating": 4.6
+  },
+  {
+    "rest": "Snack Shack",
+    "area": "Tambaram",
+    "cat": "Non-Veg",
+    "name": "Mutton Curry",
+    "price": 350,
+    "rating": 4.5
+  }
+]

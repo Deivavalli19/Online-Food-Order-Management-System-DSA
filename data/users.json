@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Admin",
+    "email": "admin@foodie.com",
+    "pw": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "role": "admin"
+  },
+  {
+    "name": "Demo User",
+    "email": "user@foodie.com",
+    "pw": "e606e38b0d8c19b24cf0ee3808183162ea7cd63ff7912dbb22b5e803286b4446",
+    "role": "customer"
+  },
+  {
+    "name": "Benedict Paul",
+    "email": "benedictpaul@gmail.com",
+    "pw": "31bdeb1a195b7bd150e1901e330cbd0a5b8acda6271f0a271410d06530207a07",
+    "role": "customer"
+  },
+  {
+    "name": "Deivavalli",
+    "email": "deiva@gmail.com",
+    "pw": "9e1a0c9aaf716a1b4cc81de7268e692455c80da1a0c4400f49958c4a27fe647c",
+    "role": "customer"
+  },
+  {
+    "name": "preethi",
+    "email": "uppumapreethi@gmail.com",
+    "pw": "21184f41b1f9ab1700b845c10a52b1f8a3b5e674f478cbc3862d49ac52cc0ccb",
+    "role": "customer"
+  }
+]

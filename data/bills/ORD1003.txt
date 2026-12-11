@@ -1,0 +1,50 @@
+                F O O D I E                 
+        Online Food Ordering System         
+     12, Main Road, Your City - 600 001     
+              PH: 98765 43210               
+           GSTIN: 33ABCDE1234F1Z5           
+          TAX INVOICE / CASH BILL           
+--------------------------------------------
+Bill No : ORD1003      08 Oct 2026, 12:39 PM
+Customer: preethi
+--------------------------------------------
+Item                 Price  Qty      Total
+--------------------------------------------
+Chicken Biryani     260.00    1     260.00
+   (Royal Tandoor)
+Butter Chicken      290.00    1     290.00
+   (Royal Tandoor)
+Mutton Curry        350.00    1     350.00
+   (Royal Tandoor)
+Egg Curry           170.00    1     170.00
+   (Snack Shack)
+Fish Fry            270.00    1     270.00
+   (Sea Breeze Grill)
+Rasmalai            100.00    2     200.00
+   (Dessert Dreams)
+Pomegranate Juice   105.00    1     105.00
+   (Green Leaf)
+Chicken Wrap        154.00    1     154.00
+   (Pizza Planet)
+Veg Sandwich         84.00    1      84.00
+   (Biryani Bhavan)
+Veg Sandwich         84.00    1      84.00
+   (Burger Barn)
+Veg Sandwich         84.00    1      84.00
+   (Pizza Planet)
+French Fries         89.00    1      89.00
+   (Juice Junction)
+--------------------------------------------
+Total Quantity                            13
+Gross Total                          2140.00
+Delivery Charges (FREE)                 0.00
+Discount                                0.00
+============================================
+NET AMOUNT (Rs)                      2140.00
+============================================
+Payment Mode : Cash on Delivery
+Status       : PAID
+Paid on      : 09 Oct 2026, 08:37 PM
+--------------------------------------------
+        Thank you! Get back soon :)         
+         Delivery was FREE for you          

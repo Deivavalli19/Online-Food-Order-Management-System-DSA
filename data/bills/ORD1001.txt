@@ -1,0 +1,29 @@
+                F O O D I E                 
+        Online Food Ordering System         
+     12, Main Road, Your City - 600 001     
+              PH: 98765 43210               
+           GSTIN: 33ABCDE1234F1Z5           
+          TAX INVOICE / CASH BILL           
+--------------------------------------------
+Bill No : ORD1001      30 Sep 2026, 02:59 PM
+Customer: Benedict Paul
+--------------------------------------------
+Item                 Price  Qty      Total
+--------------------------------------------
+Cheesecake          160.00    1     160.00
+   (Sweet Tooth)
+--------------------------------------------
+Total Quantity                             1
+Gross Total                           160.00
+Delivery Charges (FREE)                 0.00
+Discount                                0.00
+============================================
+NET AMOUNT (Rs)                       160.00
+============================================
+Payment Mode : PhonePe (UPI)
+Status       : PAID
+Txn ID       : 456789898978
+Paid on      : 30 Sep 2026, 02:59 PM
+--------------------------------------------
+        Thank you! Get back soon :)         
+         Delivery was FREE for you          
